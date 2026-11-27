@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-exo), "Exo", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-inter), "Inter", ui-monospace, SFMono-Regular, monospace;
+
+  --color-primary-50: #f0fdf4;
+  --color-primary-100: #dcfce7;
+  --color-primary-200: #bbf7d0;
+  --color-primary-400: #4ade80;
+  --color-primary-500: #22c55e;
+  --color-primary-600: #16a34a;
+  --color-primary-700: #15803d;
+  --color-primary-800: #016630;
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #101828;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-exo), "Exo", ui-sans-serif, system-ui, sans-serif;
+}
+
+.container-fresh {
+  max-width: 1536px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+/* Custom Swiper pagination bullets matching Figma */
+.fresh-hero-swiper .swiper-pagination-bullet {
+  width: 12px;
+  height: 12px;
+  background: rgba(255, 255, 255, 0.55);
+  opacity: 1;
+  border-radius: 9999px;
+  transition: all 0.25s ease;
+}
+
+.fresh-hero-swiper .swiper-pagination-bullet-active {
+  width: 32px;
+  background: #ffffff;
+}
